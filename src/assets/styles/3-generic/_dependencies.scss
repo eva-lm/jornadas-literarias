@@ -1,0 +1,45 @@
+//@import "bootstrap/scss/bootstrap";
+
+//Importar Bootsrap de manera optimizada, solo lo que necesitamos:
+
+// 1. Primero las funciones de Bootstrap (permiten manipular colores, mapas y funciones de Bootstrap)
+@import "bootstrap/scss/functions";
+
+// // 2. Sobrescrituras de variables y opciones globales ($enable-*, $primary, etc.)
+// // (Colócalas aquí o en un parcial previo antes de cargar variables/mixins)
+// $primary: #0f766e;
+
+// 2. Mis variables (para sobreescribir las de Bootstrap)
+@import "../1-settings/variables";
+
+// 3. Variables, mapas y mixins base de Bootstrap
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+
+// 4. Núcleo mínimo
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/type";
+@import "bootstrap/scss/images";
+@import "bootstrap/scss/containers";
+// @import "bootstrap/scss/grid";
+@import "bootstrap/scss/helpers";
+
+// 5. Solo los componentes que realmente vamos a usar
+@import "bootstrap/scss/navbar";
+@import "bootstrap/scss/nav";
+//@import "bootstrap/scss/collapse";
+@import "bootstrap/scss/dropdown";
+@import "bootstrap/scss/card";
+@import "bootstrap/scss/modal";
+@import "bootstrap/scss/buttons";
+@import "bootstrap/scss/forms";
+
+// 6. Utilidades y API
+@import "bootstrap/scss/utilities";
+@import "bootstrap/scss/utilities/api";
+
+//Otras librerías:
+@import "npm:@fortawesome/fontawesome-free/css/all.css";

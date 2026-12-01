@@ -1,0 +1,30 @@
+@use "../1-settings/typography";
+@use "../1-settings/variables";
+
+// h1,
+// h3 {
+//   font-family: typography.$font-heading;
+//   font-weight: 600;
+//   letter-spacing: 0.1rem;
+// }
+// h1 {
+//   text-transform: uppercase;
+//   font-size: 2.5rem;
+// }
+// h2 {
+//   font-family: typography.$font-paragraph;
+//   font-weight: 400;
+//   letter-spacing: 2px;
+//   font-size: 2rem;
+// }
+// body {
+//   display: flex;
+//   flex-direction: column;
+//   min-height: 100vh;
+//   margin: 0;
+//   font-family: typography.$font-paragraph;
+//   background-color: variables.$bg;
+//   color: variables.$black;
+//   font-size: 1rem;
+//   padding-inline: 1.5rem;
+// }
